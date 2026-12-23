@@ -1,0 +1,24 @@
+{
+  "name": "macr",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MACR1982/MACR.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MACR1982/MACR/issues"
+  },
+  "homepage": "https://github.com/MACR1982/MACR#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0"
+  }
+}
